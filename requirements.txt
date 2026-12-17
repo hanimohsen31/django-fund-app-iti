@@ -1,10 +1,10 @@
 bootstrap4==0.1.0
-Django==3.2.9
+Django==5.2.20
 django-bootstrap4==21.1
 django-filter==21.1
 django-taggit==2.0.0
 django-utils-six==2.0
-djangorestframework==3.12.4
+djangorestframework==3.18.2
 mysqlclient==1.4.6
-Pillow==7.1.1
+Pillow==13.0.0
 six==1.14.0
